@@ -13,8 +13,8 @@ y flujos no-code (n8n) que arman el plan de remediación priorizado. Ver [12. Ge
 y la documentación completa en [`docs/vulnmgmt.md`](docs/vulnmgmt.md).
 
 El informe del obligatorio (versión 3.3) está en Word,
-[`docs/Obligatorio-SRD-2026-Montero-Ramirez-v3.3.docx`](docs/Obligatorio-SRD-2026-Montero-Ramirez-v3.3.docx), y en PDF,
-[`docs/Obligatorio-SRD-2026-Montero-Ramirez-v3.3.pdf`](docs/Obligatorio-SRD-2026-Montero-Ramirez-v3.3.pdf).
+[`docs/Obligatorio-SRD-2026-Montero-Ramirez-v5.docx`](docs/Obligatorio-SRD-2026-Montero-Ramirez-v5.docx), y en PDF,
+[`docs/Obligatorio-SRD-2026-Montero-Ramirez-v5.pdf`](docs/Obligatorio-SRD-2026-Montero-Ramirez-v5.pdf).
 
 La carpeta [`siem/`](siem/README.md) guarda la configuración de Wazuh desplegada en la maqueta (decoders, reglas
 100100-100117 y el script de respuesta activa que deshabilita cuentas en FreeIPA), y `host_vars/` tiene un ejemplo por
