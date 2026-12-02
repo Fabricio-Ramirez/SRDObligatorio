@@ -12,7 +12,7 @@ Wazuh (`sudo ./bootstrap.sh --component vulnmgmt`), con panel web propio, priori
 y flujos no-code (n8n) que arman el plan de remediación priorizado. Ver [12. Gestión de vulnerabilidades](#12-gestión-de-vulnerabilidades-punto-5)
 y la documentación completa en [`docs/vulnmgmt.md`](docs/vulnmgmt.md).
 
-El informe del obligatorio (versión 3.3) está en Word,
+El informe del obligatorio (versión 5) está en Word,
 [`docs/Obligatorio-SRD-2026-Montero-Ramirez-v5.docx`](docs/Obligatorio-SRD-2026-Montero-Ramirez-v5.docx), y en PDF,
 [`docs/Obligatorio-SRD-2026-Montero-Ramirez-v5.pdf`](docs/Obligatorio-SRD-2026-Montero-Ramirez-v5.pdf).
 
